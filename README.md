@@ -30,7 +30,9 @@ Le modèle génératif utilisé est **LLaMA 3.3 70B** via l'API **Groq**, un LLM
 ### Résultats générés
 ![Résultats](screenshot2.png)
 
+## 🎬 Démonstration vidéo
 
+https://github.com/meriem310/adcraft-ia/blob/main/demo.mp4
 
 ## 🛠️ Technologies utilisées
 
@@ -75,14 +77,13 @@ adcraft-ia/
 ├── README.md           # Documentation
 ├── screenshot1.png
 └── screenshot2.png
-```
+└── demo.mp4``
 
 
 
 ## 👨‍🎓 Étudiants
 
-| Nom complet |
-|---|---|
+
 | Sahraoui Meriem 2SIC|
 | Messai Hiba 2SETP |
 
